@@ -1,0 +1,12 @@
+[
+  {"q_no": 1, "chapter": "भारतीय संविधान", "question": "भारत के संविधान को कब अपनाया गया था?",
+   "options": ["15 अगस्त 1947", "26 नवंबर 1949", "26 जनवरी 1950", "2 अक्टूबर 1950"], "answer": 1},
+  {"q_no": 2, "chapter": "भारत की नदियाँ", "question": "भारत की सबसे लंबी नदी कौन सी है?",
+   "options": ["यमुना", "ब्रह्मपुत्र", "गंगा", "गोदावरी"], "answer": 2},
+  {"q_no": 3, "chapter": "सौर मंडल", "question": "सूर्य के सबसे निकट कौन सा ग्रह है?",
+   "options": ["शुक्र", "बुध", "मंगल", "पृथ्वी"], "answer": 1},
+  {"q_no": 4, "chapter": "कंप्यूटर", "question": "CPU का पूरा नाम क्या है?",
+   "options": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Control Processing Unit"], "answer": 0},
+  {"q_no": 5, "chapter": "स्वतंत्रता संग्राम", "question": "भारत छोड़ो आंदोलन किस वर्ष शुरू हुआ?",
+   "options": ["1930", "1935", "1942", "1947"], "answer": 2}
+]
