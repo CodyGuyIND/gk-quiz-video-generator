@@ -1,5 +1,13 @@
 # GK Quiz Video Generator
 
+## ▶ Watch the tutorial
+
+
+
+https://github.com/user-attachments/assets/e30292a2-2c44-4847-8637-c4e7b302af1a
+
+
+
 Generate Hindi GK quiz Shorts/Reels (1080x1920) fully offline: PIL draws
 the quiz card, Piper TTS reads the question and options in Hindi, an
 8-second timer runs, the correct answer reveals with a bell, and a spoken
